@@ -1,0 +1,22 @@
+<svg width="290" height="60" viewBox="0 0 290 60" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .logo-path {
+      fill: #004BB3;
+    }
+  </style>
+  
+  <!-- K -->
+  <path class="logo-path" d="M10 5 L23 5 L23 27 L40 5 L55 5 L35 30 L57 55 L42 55 L25 34 L23 37 L23 55 L10 55 Z" />
+  
+  <!-- A (No crossbar) -->
+  <path class="logo-path" d="M65 55 L90 5 L102 5 L127 55 L112 55 L96 22 L80 55 Z" />
+  
+  <!-- R -->
+  <path class="logo-path" d="M135 5 L160 5 C175 5 183 12 183 23 C183 31 177 38 165 40 L185 55 L170 55 L152 41 L148 41 L148 55 L135 55 Z M148 15 L148 31 L158 31 C165 31 169 28 169 23 C169 18 165 15 158 15 Z" />
+  
+  <!-- V -->
+  <path class="logo-path" d="M190 5 L203 5 L215 38 L227 5 L240 5 L220 55 L210 55 Z" />
+  
+  <!-- O -->
+  <path class="logo-path" d="M245 30 C245 15 255 5 270 5 C285 5 295 15 295 30 C295 45 285 55 270 55 C255 55 245 45 245 30 Z M258 30 C258 40 263 45 270 45 C277 45 282 40 282 30 C282 20 277 15 270 15 C263 15 258 20 258 30 Z" />
+</svg>

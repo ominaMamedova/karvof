@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #0B0F0E;
+  --primary: #3D5BF6;
+  --primary-light: #4E6CF7;
+  --primary-lighter: #607DF8;
+  --black: #0B0F0E;
+  --black-2: #1D2322;
+  --black-3: #313736;
+  --grey: #818B9C;
+  --grey-2: #9BA6B9;
+  --grey-3: #BCC5D4;
+  --light-grey: #F1F1F1;
+  --light-grey-2: #F6F6F6;
+  --light-grey-3: #F9F9F9;
+  --red: #E04124;
+  --blue: #3D5BF6;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-light: var(--primary-light);
+  --color-primary-lighter: var(--primary-lighter);
+  --font-sans: var(--font-inter), system-ui, -apple-system, sans-serif;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
+}
+
+/* Mobil: pastki nav uchun va safe area */
+@supports (padding-bottom: env(safe-area-inset-bottom)) {
+  .safe-area-pb {
+    padding-bottom: calc(env(safe-area-inset-bottom) + 0.5rem);
+  }
+}
+
+/* Touch-friendly: pastki nav va katta tugmalar */
+@media (pointer: coarse) {
+  [data-touch-target] {
+    min-height: 44px;
+    min-width: 44px;
+  }
+}
+
+/* Animations */
+@keyframes progress-bar {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(0); }
+}
+
+.animate-progress-bar {
+  animation-name: progress-bar;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+}
