@@ -394,3 +394,5 @@ Tarjima kalitlari ishlatiladigan asosiy yo‘nalishlar:
 - to‘lov/status xabarlari
 - oqim/target API tugmalari
 - jadval header va empty holat matnlari
+#   k a r v o f  
+ 
